@@ -1,6 +1,6 @@
 module github.com/gokrazy/rsync
 
-go 1.22
+go 1.24.0
 
 require (
 	github.com/BurntSushi/toml v1.4.0
@@ -11,7 +11,7 @@ require (
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510
 	github.com/mmcloughlin/md4 v0.1.2
 	github.com/stapelberg/rsyncparse v0.0.0-20240130202559-76f2a26bb33f
-	golang.org/x/crypto v0.26.0
+	golang.org/x/crypto v0.45.0
 	golang.org/x/sync v0.8.0
-	golang.org/x/sys v0.24.0
+	golang.org/x/sys v0.38.0
 )
